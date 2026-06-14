@@ -1,0 +1,26 @@
+{
+  "Baseline IF": {
+    "Fraud F1": 0.26,
+    "Normal F1": 0.82
+  },
+  "Approach 1: Random Row Sampling": {
+    "Fraud F1": 0.15,
+    "Normal F1": 0.6
+  },
+  "Approach 2: Random Feature Sampling": {
+    "Fraud F1": 0.16,
+    "Normal F1": 0.64
+  },
+  "Approach 3: DPP Feature Sampling": {
+    "Fraud F1": 0.19,
+    "Normal F1": 0.72
+  },
+  "Approach 4: DPP-IF Single Stage": {
+    "Fraud F1": 0.1825,
+    "Normal F1": 0.6915
+  },
+  "Approach 5: DPP-IF Two Stage": {
+    "Fraud F1": 0.2031,
+    "Normal F1": 0.7397
+  }
+}

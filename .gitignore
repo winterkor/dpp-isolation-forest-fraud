@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Local Claude Code settings
+.claude/
+
+# Dataset — download from Kaggle (see README), not redistributed here
+Financial_Fraud_Dataset.csv
+
+# Reference papers — cited in README, not redistributed
+raw/papers/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
